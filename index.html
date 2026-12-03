@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>안희건 · 백엔드 개발자</title>
+<meta name="description" content="공공기관 업무 시스템을 만드는 3년차 백엔드 개발자 안희건의 이력서">
+<style>
+  :root {
+    --bg: #f7f6f3; --paper: #ffffff; --ink: #1d1d1f; --sub: #5f6368; --line: #e6e3dd;
+    --accent: #2f6fdd; --accent-soft: #e8f0fd; --chip: #f1efea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121314; --paper: #1b1c1e; --ink: #ececec; --sub: #a1a4a8; --line: #2c2e31;
+            --accent: #6ea0ff; --accent-soft: #1f2a3d; --chip: #26282b; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.65 "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 48px 24px 72px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; align-items: flex-end;
+           padding-bottom: 28px; border-bottom: 1px solid var(--line); }
+  h1 { font-size: 34px; margin: 0; letter-spacing: -0.5px; }
+  .role { color: var(--sub); margin-top: 4px; font-size: 16px; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 999px;
+         border: 1px solid var(--line); background: var(--paper); color: var(--ink); font-size: 14px; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn:hover { text-decoration: none; border-color: var(--accent); }
+
+  section { margin-top: 44px; }
+  h2 { font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent); margin: 0 0 16px; }
+  .intro p { margin: 0 0 10px; font-size: 16px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 20px; }
+  .stat { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .stat b { display: block; font-size: 22px; }
+  .stat span { color: var(--sub); font-size: 13px; }
+
+  .skills { display: grid; grid-template-columns: 120px 1fr; gap: 10px 16px; }
+  .skills dt { color: var(--sub); font-size: 14px; padding-top: 3px; }
+  .skills dd { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { background: var(--chip); border-radius: 6px; padding: 2px 9px; font-size: 13.5px; }
+
+  .company { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+  .company h3 { margin: 0; font-size: 19px; }
+  .period { color: var(--sub); font-size: 14px; font-variant-numeric: tabular-nums; }
+  .timeline { border-left: 2px solid var(--line); margin-left: 6px; padding-left: 22px; }
+  .item { position: relative; margin-bottom: 26px; }
+  .item::before { content: ""; position: absolute; left: -29px; top: 8px; width: 10px; height: 10px;
+                  border-radius: 50%; background: var(--paper); border: 2px solid var(--accent); }
+  .item h4 { margin: 0; font-size: 16.5px; }
+  .meta { color: var(--sub); font-size: 13.5px; margin: 2px 0 8px; }
+  .item ul, .card ul { margin: 6px 0 0; padding-left: 18px; }
+  .item li, .card li { margin: 3px 0; }
+  .item li b, .card li b { font-weight: 600; }
+  .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+  .tags .chip { font-size: 12.5px; }
+
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+  .card { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+  .card h4 { margin: 0; font-size: 16px; }
+  .card .meta { margin-bottom: 4px; }
+  .card .actions { margin-top: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+
+  .edu li { margin: 4px 0; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--sub); font-size: 13px; }
+  @media print { body { background: #fff; } .links, footer { display: none; } section { break-inside: avoid-page; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div>
+    <h1>안희건</h1>
+    <div class="role">백엔드 개발자 · Java / Spring · 공공기관 업무 시스템</div>
+  </div>
+  <nav class="links">
+    <a class="btn primary" href="https://github.com/GMLRJS">GitHub</a>
+    <a class="btn" href="https://ddlog.kr">뚝딱로그</a>
+    <a class="btn" href="https://link.inpock.co.kr/ai.nangbi">취미 프로젝트</a>
+  </nav>
+</header>
+
+<section class="intro">
+  <h2>About</h2>
+  <p>연구기관 세 곳의 경영정보·구매·자산 시스템을 3년 넘게 만들어 온 백엔드 개발자입니다.</p>
+  <p>Java·Spring 백엔드와 Angular 화면을 함께 개발하며, 데이터 설계부터 서버 배포까지 다룹니다.</p>
+  <p>최근에는 비임상 시험 데이터 관리·통계 시스템을 설계부터 Docker 배포까지 혼자 완성했습니다.</p>
+  <div class="stats">
+    <div class="stat"><b>3년+</b><span>공공 SI 경력</span></div>
+    <div class="stat"><b>4개</b><span>기관 프로젝트</span></div>
+    <div class="stat"><b>130+</b><span>한 프로젝트 개발 화면·팝업</span></div>
+    <div class="stat"><b>1인</b><span>설계~배포 단독 수행</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>언어</dt><dd><span class="chip">Java</span><span class="chip">TypeScript</span><span class="chip">JavaScript</span><span class="chip">Python</span><span class="chip">SQL</span></dd>
+    <dt>백엔드</dt><dd><span class="chip">Spring</span><span class="chip">Spring Security</span><span class="chip">eGovFrame</span><span class="chip">MyBatis</span><span class="chip">JSP</span></dd>
+    <dt>프론트엔드</dt><dd><span class="chip">Angular</span><span class="chip">Syncfusion</span><span class="chip">jQuery</span></dd>
+    <dt>DB</dt><dd><span class="chip">Oracle</span><span class="chip">PostgreSQL</span></dd>
+    <dt>리포트</dt><dd><span class="chip">OZ Report</span><span class="chip">Crownix Report</span><span class="chip">ClipReport</span></dd>
+    <dt>인프라·도구</dt><dd><span class="chip">Docker Compose</span><span class="chip">Linux</span><span class="chip">Git</span><span class="chip">SVN</span><span class="chip">GitHub Actions</span></dd>
+    <dt>AI·자동화</dt><dd><span class="chip">Claude API</span><span class="chip">Playwright</span><span class="chip">TensorFlow</span></dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <div class="company">
+    <h3>에이투엠 · 웹 개발 (공공 SI)</h3>
+    <span class="period">2023.09 — 현재</span>
+  </div>
+  <div class="timeline">
+
+    <div class="item">
+      <h4>국가독성과학연구소 HCD 관리·통계 시스템</h4>
+      <div class="meta">2026.08 — 2026.11 · 설계~배포 단독 수행</div>
+      <ul>
+        <li>비임상 시험 대조군 데이터 관리·통계(Mean, Min, Max, ±2SD, t-value) 시스템 단독 구축</li>
+        <li><b>데이터 설계</b>: 시험 4종을 마스터-디테일 4개 테이블로 정규화</li>
+        <li><b>중복 검사 개선</b>: 긴 평문을 코드화(담당자 협의, 코드 관리 기능 추가)하고, 마스터 먼저 → 중복 건만 디테일 조회로 단계를 나눠 불필요한 조회·비교를 줄임</li>
+        <li><b>배포</b>: 내부망 Linux 서버에 Docker Compose로 앱·DB 분리 배포, DB는 호스트 디스크 마운트로 보존</li>
+      </ul>
+      <div class="tags"><span class="chip">Spring</span><span class="chip">Angular</span><span class="chip">PostgreSQL</span><span class="chip">Docker Compose</span><span class="chip">Syncfusion</span></div>
+    </div>
+
+    <div class="item">
+      <h4>한국섬유개발연구원 차세대 통합정보시스템 구축</h4>
+      <div class="meta">2025.08 — 2025.12 · 경영정보 구매·자산 파트 (3명)</div>
+      <ul>
+        <li>구매·자산 관리 화면 17개 개발</li>
+        <li><b>구매</b>: 구매·계약 진행현황, 용역/공사 의뢰접수부터 입찰품의·낙찰자 선정까지, 업체별 계약·지체상금 현황</li>
+        <li><b>자산</b>: 부서별 보유 자산, 재물조사, 자산 처분, 관리대장, 폐기대상 현황</li>
+      </ul>
+      <div class="tags"><span class="chip">Spring</span><span class="chip">Angular</span><span class="chip">Oracle</span><span class="chip">OZ Report</span></div>
+    </div>
+
+    <div class="item">
+      <h4>국가독성과학연구소 경영정보시스템 구축</h4>
+      <div class="meta">2024.02 — 2025.05 · 전체 약 30명 중 파트 3명</div>
+      <ul>
+        <li>기존 시스템을 Angular·Spring 웹 시스템으로 재구축, 화면·팝업 130여 개 개발 (연구소 내부망)</li>
+        <li><b>구매</b>: 접수·견적 품의부터 입찰공고, 개찰, 낙찰자 선정, 계약, 입고 검수, 미지급 처리까지</li>
+        <li><b>정보보안</b>: VPN·DNS·접근 신청 관리, 보안성 검토, 침해사고 신고·처리</li>
+        <li><b>자산·시설</b>: 감가상각, 재물조사, 불용·처분·병합, 연구장비 예약, 소방계획 관리</li>
+      </ul>
+      <div class="tags"><span class="chip">Spring</span><span class="chip">Angular</span><span class="chip">Oracle</span><span class="chip">Crownix Report</span></div>
+    </div>
+
+    <div class="item">
+      <h4>한국핵융합에너지연구원 MIS 구매 시스템 고도화</h4>
+      <div class="meta">2023.09 — 2024.01 · 프로젝트 8명</div>
+      <ul>
+        <li>협력업체용 외부 구매 포털 개발: 입찰 공고부터 계약까지 온라인 처리, 내부 MIS와 연동</li>
+      </ul>
+      <div class="tags"><span class="chip">Spring</span><span class="chip">JSP</span><span class="chip">Angular</span><span class="chip">Oracle</span></div>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <div class="cards">
+    <div class="card">
+      <h4>뚝딱로그</h4>
+      <div class="meta">개인 · 2026.11 — 현재</div>
+      <p style="margin:6px 0 0">카카오톡으로 사진과 메모만 보내면 네이버 블로그·클립·인스타그램 마케팅 콘텐츠를 만들어 주는 자동화 서비스</p>
+      <ul>
+        <li>Claude API로 가게 글투에 맞춘 원고 생성</li>
+        <li>Playwright로 네이버 에디터 입력·임시저장 자동화</li>
+        <li>재시도 대기열, 암호화 백업, 상태 확인 알림</li>
+      </ul>
+      <div class="tags"><span class="chip">Python</span><span class="chip">Playwright</span><span class="chip">Claude API</span></div>
+      <div class="actions"><a class="btn" href="https://ddlog.kr">서비스</a></div>
+    </div>
+    <div class="card">
+      <h4>짤패널</h4>
+      <div class="meta">개인 · 2026.11 — 현재</div>
+      <p style="margin:6px 0 0">블로그 글쓰기 화면에서 쓰는 문단에 맞는 짤을 추천하는 크롬 확장</p>
+      <ul>
+        <li>짤 31,000여 개 임베딩 검색, 1초 안쪽 추천</li>
+        <li>유료 API 없이 무료 한국어 임베딩 모델을 홈서버에서 직접 구동</li>
+        <li>클릭 한 번으로 에디터에 바로 삽입</li>
+      </ul>
+      <div class="tags"><span class="chip">JavaScript</span><span class="chip">Chrome Extension</span><span class="chip">Python</span></div>
+    </div>
+    <div class="card">
+      <h4>공동주택 통합관리 시스템</h4>
+      <div class="meta">교육 과정 최종 프로젝트 · 2023.07 · 팀장(PL·DA)</div>
+      <ul>
+        <li>개념·논리·물리 DB 설계 전담 (전자결재, 공통코드, 첨부파일 구조)</li>
+        <li>TensorFlow 추천 3종, WebSocket 실시간 알림·채팅</li>
+      </ul>
+      <div class="tags"><span class="chip">Spring</span><span class="chip">MyBatis</span><span class="chip">Oracle</span><span class="chip">TensorFlow</span></div>
+      <div class="actions"><a class="btn" href="https://github.com/GMLRJS/finalProj">코드</a><a class="btn" href="https://www.erdcloud.com/d/WT75EFz3riDLFv9mL">ERD</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="edu">
+  <h2>Education · Certificates</h2>
+  <ul>
+    <li>배재대학교 IT경영정보학과 졸업 <span class="period">· 2016.03 — 2022.02</span></li>
+    <li>대덕인재개발원 AI기술을 활용한 소프트웨어 엔지니어링 과정 수료 (1,272시간) <span class="period">· 2022.12 — 2023.08</span></li>
+    <li>정보처리기사 <span class="period">· 2024.09</span></li>
+    <li>SQLD <span class="period">· 2023.04</span></li>
+  </ul>
+</section>
+
+<footer>© 안희건 · 이 페이지는 GitHub Pages로 운영됩니다.</footer>
+</div>
+</body>
+</html>
