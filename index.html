@@ -196,14 +196,15 @@
       <div class="tags"><span class="chip">Capacitor</span><span class="chip">JavaScript</span><span class="chip">Python</span><span class="chip">SQLite</span><span class="chip">GitHub Actions</span></div>
     </div>
     <div class="card">
-      <div class="card-head"><div class="card-title"><h4>짤패널</h4><span class="meta">개인 · 2026.11 — 현재</span></div></div>
-      <p style="margin:6px 0 0">블로그 글쓰기 화면에서 쓰는 문단에 맞는 짤을 추천하는 크롬 확장</p>
+      <div class="card-head"><div class="card-title"><h4>짤찾기</h4><span class="meta">개인 · 2026.11 — 현재</span></div><a class="btn" href="https://indigo-comte-2bb.notion.site/42c8b946e398811c94b4cf28bcab1e18">기술 정리</a></div>
+      <p style="margin:6px 0 0">쓰고 있는 문장에 맞는 짤을 찾아 주는 도구. 블로그 글쓰기 옆 크롬 확장과 아이폰 키보드에서 사용</p>
       <ul>
-        <li>짤 31,000여 개 임베딩 검색, 1초 안쪽 추천</li>
-        <li>유료 API 없이 무료 한국어 임베딩 모델을 홈서버에서 직접 구동</li>
-        <li>클릭 한 번으로 에디터에 바로 삽입</li>
+        <li><b>검색 품질 개선</b>: 상황 문장과 짤 이름표가 서로 맞지 않던 임베딩 검색에, LLM으로 짤 31,000여 개마다 "이럴 때 쓰는 짤" 설명을 미리 붙여 상황끼리 비교하도록 개선</li>
+        <li><b>LLM 의존 제거</b>: 검색마다 부르던 Claude 대신 무료 한국어 임베딩 모델(bge-m3)을 홈서버에서 직접 구동해 1초 안쪽 추천, Claude는 데이터를 만들 때 한 번만 사용</li>
+        <li><b>에디터 내부를 건드리지 않는 삽입</b>: 사진 끌어다 놓기와 같은 경로로 넣고, 사진 수가 늘었는지 세서 성공을 확인, 실패하면 붙여넣기로 안내</li>
+        <li><b>메모리 문제 두 단계 해결</b>: 모델이 디스크로 밀려나 첫 검색이 30초 걸리던 문제를 주기적 워밍업으로 막고, 서버를 홈서버로 옮겨 원인을 해소</li>
       </ul>
-      <div class="tags"><span class="chip">JavaScript</span><span class="chip">Chrome Extension</span><span class="chip">Python</span></div>
+      <div class="tags"><span class="chip">Python</span><span class="chip">sentence-transformers</span><span class="chip">Chrome Extension</span><span class="chip">Swift</span></div>
     </div>
     <div class="card">
       <div class="card-head"><div class="card-title"><h4>공동주택 통합관리 시스템</h4><span class="meta">교육 과정 최종 프로젝트 · 2023.07 · 팀장(PL·DA)</span></div><div class="card-links"><a class="btn" href="https://github.com/GMLRJS/finalProj">코드</a><a class="btn" href="https://www.erdcloud.com/d/WT75EFz3riDLFv9mL">ERD</a></div></div>
