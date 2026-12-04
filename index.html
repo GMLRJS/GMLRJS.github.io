@@ -27,7 +27,7 @@
   .role { color: var(--sub); margin-top: 4px; font-size: 16px; }
   .links { display: flex; flex-wrap: wrap; gap: 8px; }
   .btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 999px;
-         border: 1px solid var(--line); background: var(--paper); color: var(--ink); font-size: 14px; }
+         border: 1px solid var(--line); background: var(--paper); color: var(--ink); font-size: 14px; white-space: nowrap; }
   .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
   .btn:hover { text-decoration: none; border-color: var(--accent); }
 
@@ -95,7 +95,7 @@
   <p>최근에는 비임상 시험 데이터 관리·통계 시스템을 설계부터 Docker 배포까지 혼자 완성했습니다.</p>
   <div class="stats">
     <div class="stat"><b>3년+</b><span>공공 SI 경력</span></div>
-    <div class="stat"><b>4개</b><span>기관 프로젝트</span></div>
+    <div class="stat"><b>4개</b><span>프로젝트 (연구기관 3곳)</span></div>
     <div class="stat"><b>130+</b><span>한 프로젝트 개발 화면·팝업</span></div>
     <div class="stat"><b>1인</b><span>설계~배포 단독 수행</span></div>
   </div>
@@ -174,7 +174,7 @@
   <div class="cards">
     <div class="card">
       <div class="card-head"><div class="card-title"><h4>뚝딱로그</h4><span class="meta">개인 · 2026.11 — 현재</span></div><a class="btn" href="https://indigo-comte-2bb.notion.site/42c8b946e3988180b452fe44a054f683">기술 정리</a></div>
-      <p style="margin:6px 0 0">카카오톡으로 사진과 메모만 보내면 네이버 블로그·클립·인스타그램 마케팅 콘텐츠를 만들어 주는 자동화 서비스</p>
+      <p style="margin:6px 0 0">카카오톡으로 사진과 메모만 보내면 네이버 블로그·클립·인스타그램 마케팅 콘텐츠를 만들어 주는 자동화 서비스. 개인 도구에서 시작해 유료 고객 대상으로 운영해 본 경험</p>
       <ul>
         <li><b>부하 테스트로 찾은 병목</b>: 20명 동시 요청에서 189건 중 111건 연결 끊김 → 접속 대기 줄·동시 작업 수·파일 잠금 조정 후 300건 오류 0</li>
         <li><b>서버가 꺼져도 메시지 유실 없음</b>: Cloudflare Worker가 4초 안에 응답이 없으면 메시지와 사진을 7일 보관하고, 서버가 살아나면 순서대로 처리</li>
@@ -185,15 +185,15 @@
       <div class="tags"><span class="chip">Python</span><span class="chip">Playwright</span><span class="chip">Claude API</span><span class="chip">Cloudflare Workers</span><span class="chip">Ubuntu</span></div>
     </div>
     <div class="card">
-      <div class="card-head"><div class="card-title"><h4>개미집</h4><span class="meta">개인 · 2026.11 — 현재</span></div><a class="btn" href="https://indigo-comte-2bb.notion.site/42c8b946e39881c69232ea895d258eb8">기술 정리</a></div>
-      <p style="margin:6px 0 0">주식 손익을 금액 대신 치킨·국밥 개수로 바꿔 보여 주고, 잃은 만큼 땅속 깊이 내려가는 개미 커뮤니티 앱</p>
+      <div class="card-head"><div class="card-title"><h4>가징</h4><span class="meta">개인 · 2026.11 — 현재</span></div><a class="btn" href="https://indigo-comte-2bb.notion.site/42c8b946e398817d933dcfc3c4f8ce3a">기술 정리</a></div>
+      <p style="margin:6px 0 0">맛집 릴스를 인스타 DM으로 공유하면 지도에 꽂아 주고, 친구들이 저장한 곳을 여행 지역별로 한 지도에 합쳐 주는 서비스. 앱 설치·로그인 없이 사용</p>
       <ul>
-        <li><b>데이터 이용 범위를 출시 전에 확인</b>: KRX에 직접 문의해 환산 결과만 보여 줘도 제3자 제공에 해당한다는 답을 받고, 출처 표시만 하면 쓸 수 있는 공공데이터포털로 기본 시세 출처를 전환</li>
-        <li><b>코드 하나로 웹·iOS·Android</b>: 웹 화면을 Capacitor로 감싸고, Android APK는 push마다 GitHub Actions가 빌드</li>
-        <li><b>개인정보 최소화</b>: 로그인 없이 별명과 기기 토큰(해시만 저장)으로 시작, 서버에는 총손익만 저장, 글꼴을 앱에 넣어 외부 요청 제거</li>
-        <li><b>장국추천</b>: 매시간 구글 트렌드 수집 → 심사용 위험 필터·국장 문화용 주식 필터 → 이름만 닮은 종목을 엮는 말장난 엔진</li>
+        <li><b>AI는 읽기만, 확인은 지도 검색</b>: Claude Haiku가 캡션(없으면 사진·영상 장면)에서 가게 이름을 뽑고, 카카오·네이버 장소 검색으로 실제 가게인지 확인. 확실할 때만 저장하고 애매하면 DM 버튼으로 되물음</li>
+        <li><b>DM 유실 없애기</b>: 한꺼번에 보내면 일부 답장이 사라지던 문제를 웹훅 이벤트 큐로 해결. 실패 시 3번 재시도 후 사과 답장, 답장을 먼저 저장해 전송만 실패하면 AI를 다시 부르지 않음</li>
+        <li><b>친구 초대 흐름 개선</b>: 카톡 브라우저에서 인스타가 안 열리는 문제를 웹 초대 페이지의 외부 브라우저 자동 전환으로, 팔로우 반영 지연은 초대 코드를 실은 버튼과 1시간 유예로 해결해 3단계로 줄임</li>
+        <li><b>테스트 코드</b>: 테스트 36개로 가게 맞추기, 팔로우 조건, 웹훅 서명, 하루 한도, 초대 흐름을 검증</li>
       </ul>
-      <div class="tags"><span class="chip">Capacitor</span><span class="chip">JavaScript</span><span class="chip">Python</span><span class="chip">SQLite</span><span class="chip">GitHub Actions</span></div>
+      <div class="tags"><span class="chip">Node.js</span><span class="chip">SQLite</span><span class="chip">Claude API</span><span class="chip">Naver·Kakao Map</span><span class="chip">Instagram DM</span></div>
     </div>
     <div class="card">
       <div class="card-head"><div class="card-title"><h4>짤찾기</h4><span class="meta">개인 · 2026.11 — 현재</span></div><a class="btn" href="https://indigo-comte-2bb.notion.site/42c8b946e398811c94b4cf28bcab1e18">기술 정리</a></div>
@@ -207,36 +207,18 @@
       <div class="tags"><span class="chip">Python</span><span class="chip">sentence-transformers</span><span class="chip">Chrome Extension</span><span class="chip">Swift</span></div>
     </div>
     <div class="card">
-      <div class="card-head"><div class="card-title"><h4>가징</h4><span class="meta">개인 · 2026.12 — 현재</span></div><a class="btn" href="https://indigo-comte-2bb.notion.site/42c8b946e398817d933dcfc3c4f8ce3a">기술 정리</a></div>
-      <p style="margin:6px 0 0">맛집 릴스를 인스타 DM으로 공유하면 지도에 꽂아 주고, 친구들이 저장한 곳을 여행 지역별로 한 지도에 합쳐 주는 서비스. 앱 설치·로그인 없이 사용</p>
-      <ul>
-        <li><b>AI는 읽기만, 확인은 지도 검색</b>: Claude Haiku가 캡션(없으면 사진·영상 장면)에서 가게 이름을 뽑고, 카카오·네이버 장소 검색으로 실제 가게인지 확인. 확실할 때만 저장하고 애매하면 DM 버튼으로 되물음</li>
-        <li><b>DM 유실 없애기</b>: 한꺼번에 보내면 일부 답장이 사라지던 문제를 웹훅 이벤트 큐로 해결. 실패 시 3번 재시도 후 사과 답장, 답장을 먼저 저장해 전송만 실패하면 AI를 다시 부르지 않음</li>
-        <li><b>친구 초대 흐름 개선</b>: 카톡 브라우저에서 인스타가 안 열리는 문제를 웹 초대 페이지의 외부 브라우저 자동 전환으로, 팔로우 반영 지연은 초대 코드를 실은 버튼과 1시간 유예로 해결해 3단계로 줄임</li>
-        <li><b>DM으로 시작해 앱으로</b>: 설치 문턱 없이 데이터를 쌓고, 친구들과 실제로 가기로 확정한 맛집 데이터를 앱 전환의 강점으로 설계</li>
-      </ul>
-      <div class="tags"><span class="chip">Node.js</span><span class="chip">SQLite</span><span class="chip">Claude API</span><span class="chip">Naver·Kakao Map</span><span class="chip">Instagram DM</span></div>
+      <div class="card-head"><div class="card-title"><h4>개미집</h4><span class="meta">개인 · 2026.11 — 현재</span></div><a class="btn" href="https://indigo-comte-2bb.notion.site/42c8b946e39881c69232ea895d258eb8">기술 정리</a></div>
+      <p style="margin:6px 0 0">주식 손익을 치킨·국밥 개수로 바꿔 보여 주는 개미 커뮤니티 앱. 출시 전 KRX에 직접 문의해 시세 이용 범위를 확인하고 공공데이터포털로 출처를 전환</p>
+      <div class="tags"><span class="chip">Capacitor</span><span class="chip">JavaScript</span><span class="chip">Python</span><span class="chip">SQLite</span><span class="chip">GitHub Actions</span></div>
     </div>
     <div class="card">
       <div class="card-head"><div class="card-title"><h4>그거망고</h4><span class="meta">개인 · 2026.11 — 현재</span></div><a class="btn" href="https://indigo-comte-2bb.notion.site/42c8b946e3988172b462cd1b5a71c98c">기술 정리</a></div>
-      <p style="margin:6px 0 0">2010~2020년 아이폰의 색감을 찍는 화면에서부터 그대로 보여 주는 아이폰 카메라 앱. 찍은 뒤 보정 없이 바로 완성</p>
-      <ul>
-        <li><b>눈대중 대신 데이터로 만든 필터</b>: 손으로 맞춘 필터가 인위적이어서, EXIF로 원본임을 확인한 기종별 사진을 최대 200장씩 모아 요즘 폰 사진과 채널별 분위수 대응으로 비교하고 17점 톤 커브를 추출 (손맞춤 → 45장 → 200장)</li>
-        <li><b>분석 버그를 잡아 재계산</b>: 모든 기종의 채도가 과하게 나온 원인을 기준 사진을 앞 25장만 쓰던 코드에서 찾아 수정, 이후 실행마다 사용한 사진 수를 기록</li>
-        <li><b>찍는 순간 완성</b>: AVFoundation 프레임마다 Core Image 필터를 실시간 적용하고, 줌·초점·밝기 조작은 아이폰 기본 카메라와 똑같이 구성</li>
-        <li><b>사진이 밖으로 나가지 않게</b>: 네트워크 코드 없이 사진첩 '추가만' 권한 사용, 심사 대비 기종 상표 대신 연도로만 필터 이름 표기</li>
-      </ul>
+      <p style="margin:6px 0 0">2010~2020년 아이폰 색감을 찍는 화면에서부터 보여 주는 카메라 앱. EXIF로 원본임을 확인한 사진을 기종별 최대 200장씩 분석해 톤 커브 필터를 추출</p>
       <div class="tags"><span class="chip">Swift</span><span class="chip">SwiftUI</span><span class="chip">AVFoundation</span><span class="chip">Core Image</span><span class="chip">Python</span></div>
     </div>
     <div class="card">
       <div class="card-head"><div class="card-title"><h4>눈을감자</h4><span class="meta">개인 · 2026.11 — 현재</span></div><a class="btn" href="https://indigo-comte-2bb.notion.site/42c8b946e39881afb6e2fd02745bf9b6">기술 정리</a></div>
-      <p style="margin:6px 0 0">공중화장실 칸 문을 열기 전, 변기 안쪽을 무지개 무늬로 미리 가려 두고 깨끗할 때만 걷어 주는 아이폰 앱</p>
-      <ul>
-        <li><b>틀려도 안전한 기본값</b>: "더러우면 경고" 대신 처음부터 가려 두고 깨끗하다고 확신할 때만 걷도록 설계를 뒤집어, AI 판정이 틀려도 사용자가 보지 않게 함</li>
-        <li><b>온디바이스 인식</b>: Core ML(YOLOv3 Tiny)로 변기를 찾고 안쪽 색을 분석해 판정, 화장실 영상은 저장하거나 전송하지 않음</li>
-        <li><b>깜빡임 없는 판정</b>: 프레임 단위 판정이 SAFE·WARNING을 오가던 문제를 최근 판정 누적(8회 연속 깨끗해야 SAFE, 3회 이상 감지 시 WARNING)으로 해결</li>
-        <li><b>이유 있는 CAUTION</b>: 애매하면 어두움(플래시 자동 켜기)·너무 가까움·흔들림·뚜껑 닫힘으로 이유를 나눠 안내하고, 3초가 넘으면 WARNING</li>
-      </ul>
+      <p style="margin:6px 0 0">공중화장실 변기 안쪽을 미리 가려 두고 깨끗할 때만 걷어 주는 아이폰 앱. 판정이 틀려도 사용자가 보지 않는 기본 가림 설계, 영상은 폰 안에서만 처리(Core ML)</p>
       <div class="tags"><span class="chip">Swift</span><span class="chip">SwiftUI</span><span class="chip">Core ML</span><span class="chip">Vision</span><span class="chip">AVFoundation</span></div>
     </div>
     <div class="card">
