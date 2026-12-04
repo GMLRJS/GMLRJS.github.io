@@ -229,6 +229,17 @@
       <div class="tags"><span class="chip">Swift</span><span class="chip">SwiftUI</span><span class="chip">AVFoundation</span><span class="chip">Core Image</span><span class="chip">Python</span></div>
     </div>
     <div class="card">
+      <div class="card-head"><div class="card-title"><h4>눈을감자</h4><span class="meta">개인 · 2026.11 — 현재</span></div><a class="btn" href="https://indigo-comte-2bb.notion.site/42c8b946e39881afb6e2fd02745bf9b6">기술 정리</a></div>
+      <p style="margin:6px 0 0">공중화장실 칸 문을 열기 전, 변기 안쪽을 무지개 무늬로 미리 가려 두고 깨끗할 때만 걷어 주는 아이폰 앱</p>
+      <ul>
+        <li><b>틀려도 안전한 기본값</b>: "더러우면 경고" 대신 처음부터 가려 두고 깨끗하다고 확신할 때만 걷도록 설계를 뒤집어, AI 판정이 틀려도 사용자가 보지 않게 함</li>
+        <li><b>온디바이스 인식</b>: Core ML(YOLOv3 Tiny)로 변기를 찾고 안쪽 색을 분석해 판정, 화장실 영상은 저장하거나 전송하지 않음</li>
+        <li><b>깜빡임 없는 판정</b>: 프레임 단위 판정이 SAFE·WARNING을 오가던 문제를 최근 판정 누적(8회 연속 깨끗해야 SAFE, 3회 이상 감지 시 WARNING)으로 해결</li>
+        <li><b>이유 있는 CAUTION</b>: 애매하면 어두움(플래시 자동 켜기)·너무 가까움·흔들림·뚜껑 닫힘으로 이유를 나눠 안내하고, 3초가 넘으면 WARNING</li>
+      </ul>
+      <div class="tags"><span class="chip">Swift</span><span class="chip">SwiftUI</span><span class="chip">Core ML</span><span class="chip">Vision</span><span class="chip">AVFoundation</span></div>
+    </div>
+    <div class="card">
       <div class="card-head"><div class="card-title"><h4>공동주택 통합관리 시스템</h4><span class="meta">교육 과정 최종 프로젝트 · 2023.07 · 팀장(PL·DA)</span></div><div class="card-links"><a class="btn" href="https://github.com/GMLRJS/finalProj">코드</a><a class="btn" href="https://www.erdcloud.com/d/WT75EFz3riDLFv9mL">ERD</a></div></div>
       <ul>
         <li>개념·논리·물리 DB 설계 전담 (전자결재, 공통코드, 첨부파일 구조)</li>
