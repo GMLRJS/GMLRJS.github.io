@@ -218,6 +218,17 @@
       <div class="tags"><span class="chip">Node.js</span><span class="chip">SQLite</span><span class="chip">Claude API</span><span class="chip">Naver·Kakao Map</span><span class="chip">Instagram DM</span></div>
     </div>
     <div class="card">
+      <div class="card-head"><div class="card-title"><h4>그거망고</h4><span class="meta">개인 · 2026.11 — 현재</span></div><a class="btn" href="https://indigo-comte-2bb.notion.site/42c8b946e3988172b462cd1b5a71c98c">기술 정리</a></div>
+      <p style="margin:6px 0 0">2010~2020년 아이폰의 색감을 찍는 화면에서부터 그대로 보여 주는 아이폰 카메라 앱. 찍은 뒤 보정 없이 바로 완성</p>
+      <ul>
+        <li><b>눈대중 대신 데이터로 만든 필터</b>: 손으로 맞춘 필터가 인위적이어서, EXIF로 원본임을 확인한 기종별 사진을 최대 200장씩 모아 요즘 폰 사진과 채널별 분위수 대응으로 비교하고 17점 톤 커브를 추출 (손맞춤 → 45장 → 200장)</li>
+        <li><b>분석 버그를 잡아 재계산</b>: 모든 기종의 채도가 과하게 나온 원인을 기준 사진을 앞 25장만 쓰던 코드에서 찾아 수정, 이후 실행마다 사용한 사진 수를 기록</li>
+        <li><b>찍는 순간 완성</b>: AVFoundation 프레임마다 Core Image 필터를 실시간 적용하고, 줌·초점·밝기 조작은 아이폰 기본 카메라와 똑같이 구성</li>
+        <li><b>사진이 밖으로 나가지 않게</b>: 네트워크 코드 없이 사진첩 '추가만' 권한 사용, 심사 대비 기종 상표 대신 연도로만 필터 이름 표기</li>
+      </ul>
+      <div class="tags"><span class="chip">Swift</span><span class="chip">SwiftUI</span><span class="chip">AVFoundation</span><span class="chip">Core Image</span><span class="chip">Python</span></div>
+    </div>
+    <div class="card">
       <div class="card-head"><div class="card-title"><h4>공동주택 통합관리 시스템</h4><span class="meta">교육 과정 최종 프로젝트 · 2023.07 · 팀장(PL·DA)</span></div><div class="card-links"><a class="btn" href="https://github.com/GMLRJS/finalProj">코드</a><a class="btn" href="https://www.erdcloud.com/d/WT75EFz3riDLFv9mL">ERD</a></div></div>
       <ul>
         <li>개념·논리·물리 DB 설계 전담 (전자결재, 공통코드, 첨부파일 구조)</li>
