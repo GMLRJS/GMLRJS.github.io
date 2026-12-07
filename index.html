@@ -214,17 +214,32 @@
     </div>
     <div class="card">
       <div class="card-head"><div class="card-title"><h4>개미집</h4><span class="meta">개인 · 2026.11 — 현재 · App Store 출시</span></div><div class="card-links"><a class="btn" href="https://apps.apple.com/kr/app/id6842266645">App Store</a><a class="btn" href="https://indigo-comte-2bb.notion.site/42c8b946e39881c69232ea895d258eb8">기술 정리</a></div></div>
-      <p style="margin:6px 0 0">주식 손익을 치킨·국밥 개수로 바꿔 보여 주는 개미 커뮤니티 앱. 출시 전 KRX에 직접 문의해 시세 이용 범위를 확인하고 공공데이터포털로 출처를 전환</p>
+      <p style="margin:6px 0 0">주식 손익을 치킨·국밥 개수로 바꿔 보여 주는 개미 커뮤니티 앱</p>
+      <ul>
+        <li><b>시세 이용 범위 확인</b>: 출시 전 KRX에 약관의 경계 사례를 나눠 직접 문의. 가공한 값도 제3자 제공이라는 답을 받고, 같은 날 기본 시세 출처를 공공데이터포털로 교체</li>
+        <li><b>로그인 없는 구조</b>: 기기에서 만든 64자리 토큰의 해시만 서버에 저장하고, 서버에는 별명과 총손익만 둠 (종목·수량은 받지 않음)</li>
+        <li><b>엔진 하나를 두 곳에서</b>: 말장난 종목 추천 엔진 하나를 서버(Node)와 앱 화면에서 같은 파일로 쓰고, 날짜를 시드로 써서 누가 봐도 같은 추천</li>
+      </ul>
       <div class="tags"><span class="chip">Capacitor</span><span class="chip">JavaScript</span><span class="chip">Python</span><span class="chip">SQLite</span><span class="chip">GitHub Actions</span></div>
     </div>
     <div class="card">
       <div class="card-head"><div class="card-title"><h4>그거망고</h4><span class="meta">개인 · 2026.11 — 현재 · App Store 출시</span></div><div class="card-links"><a class="btn" href="https://apps.apple.com/kr/app/id6842266260">App Store</a><a class="btn" href="https://indigo-comte-2bb.notion.site/42c8b946e3988172b462cd1b5a71c98c">기술 정리</a></div></div>
-      <p style="margin:6px 0 0">2010~2020년 아이폰 색감을 찍는 화면에서부터 보여 주는 카메라 앱. EXIF로 원본임을 확인한 사진을 기종별 최대 200장씩 분석해 톤 커브 필터를 추출</p>
+      <p style="margin:6px 0 0">2010~2020년 아이폰 색감을 찍는 화면에서부터 보여 주는 카메라 앱</p>
+      <ul>
+        <li><b>필터를 데이터로</b>: 눈대중 필터가 인위적이라, EXIF로 기종·원본 여부를 확인한 사진만 골라(업로더당 8장 제한) 요즘 폰 사진과 분위수 대응으로 17점 톤 커브를 추출. 손맞춤 → 45장 → 200장</li>
+        <li><b>분석 버그 추적</b>: 200장 재계산에서 채도가 과하게 나온 원인(기준 사진을 앞 25장만 쓰던 코드)을 찾아 고치고, 이후 실행마다 사용한 사진 수를 기록</li>
+        <li><b>실기기에서 찾은 회전 문제</b>: 셀카 미리보기가 90도 돌아가던 원인(최신 전면 카메라는 버퍼를 이미 세로로 줌)을 찾아, 버퍼가 가로일 때만 돌리도록 수정</li>
+      </ul>
       <div class="tags"><span class="chip">Swift</span><span class="chip">SwiftUI</span><span class="chip">AVFoundation</span><span class="chip">Core Image</span><span class="chip">Python</span></div>
     </div>
     <div class="card">
       <div class="card-head"><div class="card-title"><h4>눈을감자</h4><span class="meta">개인 · 2026.11 — 현재 · App Store 출시</span></div><div class="card-links"><a class="btn" href="https://apps.apple.com/kr/app/id6842265676">App Store</a><a class="btn" href="https://indigo-comte-2bb.notion.site/42c8b946e39881afb6e2fd02745bf9b6">기술 정리</a></div></div>
-      <p style="margin:6px 0 0">공중화장실 변기 안쪽을 미리 가려 두고 깨끗할 때만 걷어 주는 아이폰 앱. 판정이 틀려도 사용자가 보지 않는 기본 가림 설계, 영상은 폰 안에서만 처리(Core ML)</p>
+      <p style="margin:6px 0 0">공중화장실 변기 안쪽을 미리 가려 두고 깨끗할 때만 걷어 주는 아이폰 앱</p>
+      <ul>
+        <li><b>틀려도 안전한 기본값</b>: "더러우면 경고"는 한 번만 틀려도 사용자가 보게 되므로, 처음부터 가리고 깨끗할 때만 걷음. 변기를 못 찾으면 화면 가운데를 가림</li>
+        <li><b>깜빡이는 판정 안정화</b>: 조명·손떨림으로 프레임마다 바뀌던 판정을 최근 결과로 결정(SAFE는 8번 연속, WARNING은 3번 이상). 변기를 놓쳐도 15프레임 동안 위치 유지</li>
+        <li><b>폰 안에서만 처리</b>: 화장실 영상이라 저장·전송 없이 Core ML(YOLOv3 Tiny)로 변기를 찾고 픽셀 색 비율로 판정</li>
+      </ul>
       <div class="tags"><span class="chip">Swift</span><span class="chip">SwiftUI</span><span class="chip">Core ML</span><span class="chip">Vision</span><span class="chip">AVFoundation</span></div>
     </div>
     <div class="card">
