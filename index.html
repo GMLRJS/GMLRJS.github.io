@@ -71,7 +71,9 @@
 
   .edu li { margin: 4px 0; }
   footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--sub); font-size: 13px; }
-  @media print { body { background: #fff; } .links, footer { display: none; } section { break-inside: avoid-page; } }
+  @media print { body { background: #fff; } footer { display: none; } section { break-inside: avoid-page; }
+                 .links .btn { border: 0; padding: 0 8px 0 0; background: none; color: #000; }
+                 .links a[href^="http"]::after { content: " " attr(href); color: #555; } }
 </style>
 </head>
 <body>
@@ -83,7 +85,8 @@
     <div class="role">백엔드 개발자 · Java / Spring · 공공기관 업무 시스템</div>
   </div>
   <nav class="links">
-    <a class="btn primary" href="https://github.com/GMLRJS">GitHub</a>
+    <a class="btn primary" href="mailto:gmlrjs0416@gmail.com">gmlrjs0416@gmail.com</a>
+    <a class="btn" href="https://github.com/GMLRJS">GitHub</a>
     <a class="btn" href="https://link.inpock.co.kr/ai.nangbi">취미 프로젝트</a>
   </nav>
 </header>
