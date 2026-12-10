@@ -130,11 +130,11 @@
 
     <div class="item">
       <h4>국가독성과학연구소 HCD 관리·통계 시스템</h4>
-      <div class="meta">2026.08 — 2026.11 · 설계~배포 단독 수행</div>
+      <div class="meta">2026.08 — 2026.11 · 분석·설계·개발·배포 단독 수행</div>
       <ul>
         <li>비임상 시험 대조군 데이터 관리·통계(Mean, Min, Max, ±2SD, t-value) 시스템 단독 구축</li>
-        <li><b>데이터 설계</b>: 시험 4종을 마스터-디테일 4개 테이블로 정규화</li>
-        <li><b>중복 검사 개선</b>: 긴 평문을 코드화(담당자 협의, 코드 관리 기능 추가)하고, 마스터 먼저 → 중복 건만 디테일 조회로 단계를 나눠 불필요한 조회·비교를 줄임</li>
+        <li><b>데이터 설계</b>: 결과 항목이 서로 다른 시험 4종을 공통 정보는 마스터, 결과는 시험별 디테일로 정규화</li>
+        <li><b>중복 검사 개선</b>: 코드 없는 원시 데이터라 비교가 어려워, 코드화할 항목을 담당자에게 먼저 제안해 코드 체계를 정하고 코드 관리 기능을 추가. 마스터 먼저 → 중복 건만 디테일 조회로 단계를 나눠 불필요한 조회·비교를 줄임</li>
         <li><b>배포</b>: 내부망 Linux 서버에 Docker Compose로 앱·DB 분리 배포, DB는 호스트 디스크 마운트로 보존</li>
       </ul>
       <div class="tags"><span class="chip">Spring</span><span class="chip">Angular</span><span class="chip">PostgreSQL</span><span class="chip">Docker Compose</span><span class="chip">Syncfusion</span></div>
@@ -142,7 +142,7 @@
 
     <div class="item">
       <h4>한국섬유개발연구원 차세대 통합정보시스템 구축</h4>
-      <div class="meta">2025.08 — 2025.12 · 경영정보 구매·자산 파트 (3명)</div>
+      <div class="meta">2025.08 — 2026.03 · 경영정보 구매·자산 파트 (3명)</div>
       <ul>
         <li>국가독성과학연구소에서 구축한 구매·자산 시스템을 기관 업무에 맞게 커스터마이징, 화면 17개 (구매·계약 진행현황, 용역/공사 입찰, 재물조사, 자산 처분 등)</li>
       </ul>
